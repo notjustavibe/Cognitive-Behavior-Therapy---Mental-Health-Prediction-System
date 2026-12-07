@@ -13,6 +13,7 @@ import joblib
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score
+import zipfile
 
 BASE_DIR   = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(BASE_DIR, "model.pkl")
@@ -86,7 +87,12 @@ def load_and_merge():
     # ── Mental Health Dataset (DS2) ──────────────────────────────────────────
     # Sample FIRST (same rows as before: same seed, same index) so the heavy
     # feature engineering below runs on 30k rows instead of 292k -> far less RAM.
-    df2 = pd.read_csv(os.path.join(BASE_DIR, "Mental_Health_Dataset.csv"))
+    zip_path = os.path.join(BASE_DIR, "Mental Health Dataset-compressed.zip")
+    with zipfile.ZipFile(zip_path) as z:
+        name = next(n for n in z.namelist()
+                    if n.lower().endswith(".csv") and not n.startswith("__MACOSX"))
+        with z.open(name) as f:
+            df2 = pd.read_csv(f)
     df2 = df2.sample(30000, random_state=42).reset_index(drop=True)
 
     yn = {'Yes':1,'No':0,'Maybe':0.5}
