@@ -18,7 +18,7 @@ import zipfile
 BASE_DIR   = os.path.dirname(os.path.abspath(__file__))
 MODEL_PATH = os.path.join(BASE_DIR, "model.pkl")
 COUNTRY_LIST  = ['United States','United Kingdom','Canada','Germany',
-                 'Netherlands','Ireland','Australia','France','India','Other']
+                 'Netherlands','Ireland','Australia','France','India','Other','Pakistan']
 
 def load_and_merge():
     """Load both datasets, harmonise features, return combined DataFrame."""
