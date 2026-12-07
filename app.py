@@ -164,6 +164,8 @@ def to_risk(score, lo=(1.5, 2.5, 3.5)):
 
 def build_feature_vector(form, gender_enc, age_bucket):
     """Map user's form inputs → model feature vector."""
+    country = form.get('country')                      # new
+    country_enc = COUNTRY_LIST.index(country) if country in COUNTRY_LIST else COUNTRY_LIST.index('Other')
     dep  = int(form['depression'])
     anx  = int(form['anxiety'])
     iso  = int(form['isolation'])
@@ -207,7 +209,7 @@ def build_feature_vector(form, gender_enc, age_bucket):
         growing_stress, changes_habits, mh_history, coping_struggles,
         work_interest, social_weakness, mh_interview, care_options_f,
         family_risk, has_treatment, mood_swings, days_indoors,
-        gender_enc, occ, age_bucket,
+        gender_enc,country_enc, occ, age_bucket,
         stress_coping, mood_social, indoor_stress, care_history
     ]], dtype=float)
 
