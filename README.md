@@ -4,7 +4,7 @@
 ---
 Latest: https://cognitive-behavior-therapy-mental-h.vercel.app/  (**Live app on Vercel**)
 ---
-Other Platforms: https://cognitive-behavior-therapy-mental-health.onrender.com/   **Live app on Render:**
+Other Platforms: https://cognitive-behavior-therapy-mental-health.onrender.com/   (**Live app on Render**)
 
 > **Disclaimer:** MindCheck is a screening demo, not a medical diagnosis. If you are concerned about your mental health, speak to a qualified professional. In Pakistan, in immediate danger, call 15, 1122 or 115.
 
