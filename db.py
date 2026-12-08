@@ -10,6 +10,7 @@ import json
 import sqlite3
 import datetime
 
+
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.environ.get("MINDCHECK_DB", os.path.join(BASE_DIR, "mindcheck.db"))
 
@@ -43,7 +44,9 @@ CREATE INDEX IF NOT EXISTS idx_assess_user ON assessments(user_id, created_at);
 def _now():
     return datetime.datetime.utcnow().replace(microsecond=0).isoformat(sep=" ")
 
-
+if os.environ.get("VERCEL"):
+    DB_PATH = "/tmp/mindcheck.db"   # the only writable folder on Vercel
+    
 def connect():
     conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
