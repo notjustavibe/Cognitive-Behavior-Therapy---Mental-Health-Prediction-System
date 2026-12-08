@@ -1,4 +1,4 @@
-# MindCheck: Cognitive Behavioral Report
+# MindCheck: Cognitive Behavioral Report  
 
 A Flask web app that turns a short questionnaire about daily life and demographics into a mental health screening report.
 
