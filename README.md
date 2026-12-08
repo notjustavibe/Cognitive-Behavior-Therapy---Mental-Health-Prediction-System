@@ -1,11 +1,11 @@
 # MindCheck: Cognitive Behavioral Report  
 
-A Flask web app that turns a short questionnaire about daily life and demographics into a mental health screening report.
+### A Flask web app that turns a short questionnaire about daily life and demographics into a mental health screening report.
 ---
-Latest: **Live app on Vercel**  https://cognitive-behavior-therapy-mental-h.vercel.app/
+Latest: https://cognitive-behavior-therapy-mental-h.vercel.app/  (**Live app on Vercel**)
 ---
-Other Platforms: **Live app on Render:** https://cognitive-behavior-therapy-mental-health.onrender.com/
----
+Other Platforms: https://cognitive-behavior-therapy-mental-health.onrender.com/   **Live app on Render:**
+
 > **Disclaimer:** MindCheck is a screening demo, not a medical diagnosis. If you are concerned about your mental health, speak to a qualified professional. In Pakistan, in immediate danger, call 15, 1122 or 115.
 
 ## Features
